@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz-form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+       <h1>JavaScript Quiz</h1>
+       <form id='quiz-form'>
+            <div class="question">
+                <p>1. What does document.querySelector('form') do?</p>
+                <label><input type="radio" name="q1" value="Creates a form element"> Creates a form element</label><br/>
+                
+                <label><input type="radio" name="q1" value="Selects the first <form> element in the DOM"> Selects the first &lt;form&gt; element in the DOM</label><br/>
+                <label><input type="radio" name="q1" value="Deletes the form element"> Deletes the form element</label><br/>
+            </div>
+            <div class="question">
+                <p>2. What does e.preventDefault() do in a form submit event?</p>
+                <label><input type="radio" name="q2" value="Prevents the form from submitting and reloading the page"> Prevents the form from submitting and reloading the page</label><br/>
+                <label><input type="radio" name="q2" value="Reloads the page"> Reloads the page</label><br/>
+                <label><input type="radio" name="q2" value="Clears the form inputs"> Clears the form inputs</label><br/>
+            </div>
+
+            <div class="question">
+                <p>3. How do you remove an element from the DOM?</p>
+                <label><input type="radio" name="q3" value="element.delete()"> element.delete()</label><br/>
+                <label><input type="radio" name="q3" value="element.remove()"> element.remove()</label><br/>
+                <label><input type="radio" name="q3" value="element.hide()"> element.hide()</label><br/>
+            </div>
+
+            <div class="question">
+                <p>4. Which property adds a line-through to text?</p>
+                <label><input type="radio" name="q4" value="element.style.textDecoration = 'line-through'"> element.style.textDecoration = "line-through"</label><br/>
+                <label><input type="radio" name="q4" value="element.style.color = 'line-through'"> element.style.color = "line-through"</label><br/>
+                <label><input type="radio" name="q4" value="element.text = 'line-through'"> element.text = "line-through"</label><br/>
+            </div>
+
+            <div class="question">
+                <p>5. Why use input.value.trim() before adding a task?</p>
+                <label><input type="radio" name="q5" value="To remove leading and trailing spaces from the input"> To remove leading and trailing spaces from the input</label><br/>
+                <label><input type="radio" name="q5" value="Converts to uppercase"> To convert the input into uppercase</label><br/>
+                <label><input type="radio" name="q5" value="Makes task bold"> To make the task bold</label><br/>
+            </div>
+            <button type="submit" class="submit btn">Submit</button>
+       </form>
+       <div class="result" id="result"></div>
+       <div id="out"></div>
+    </div>
+  
+</body>
+<script src="script.js"></script>
+</html>

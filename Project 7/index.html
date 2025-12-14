@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astrology</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+            <h1>Astrology Insights</h1>
+            <form id="astroform">
+                <label for="name">First Name:</label>
+                <input type="text" id="name" name="name">
+            
+        
+                <label for="sur">Surname:</label>
+                <input type="text" id="sname" name="sname">
+            
+        
+                <label for="date">Date of Birth (Day):</label>
+                <input type="number" name="date" required min="1" max="31" id="date">
+            
+        
+                <label for="month">Month:</label>
+                <input type="number" name="month" required min="1" max="12" id="month">
+            
+        
+                <label for="year">Year:</label>
+                
+                <input type="number" name="year" required min="1900" max="2025" id="year">
+        
+                <button type="submit" value="GetInsights">Get Insights</button>
+            
+        </form>
+        <div class="result" id="result"></div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>

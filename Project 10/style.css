@@ -1,0 +1,25 @@
+body{
+    background-color: #313131;
+    color: rgb(7, 7, 7);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    background-color: rgb(129, 120, 120);
+    width: 400px;
+}
+
+h1{
+    text-align: center;
+}
+
+.question{
+    /* background-color: rgb(247, 243, 243); */
+    margin: 15px;
+}
+.submit{
+    margin-left: 43%;
+}
